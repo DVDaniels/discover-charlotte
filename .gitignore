@@ -1,0 +1,12 @@
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local previews and scratch
+*.preview.local.html
+.cache/
+
+# Node, just in case
+node_modules/
